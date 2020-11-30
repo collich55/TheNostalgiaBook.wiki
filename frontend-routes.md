@@ -1,0 +1,30 @@
+- /
+  - Splash
+- /login
+  - SessionForm
+- /signup
+  - SessionForm
+- /feed
+  - PostIndex
+    - PostIndexItem
+      - CommentIndexItem
+- /users/:userId
+  - ProfileComponent
+  - PostIndex
+    - PostIndexItem
+      - CommentsIndexItem
+- /posts/new
+  - PostForm
+- /posts/:postId
+  - PostShow
+    - /posts/:postId/comments
+      - CommentsIndex
+        - CommentsIndexItem
+          - /posts/:postId/comments/new
+            - CommentForm
+          - /posts/:postId/comments/edit
+            - CommentForm
+- /posts/:postId/edit
+  - PostForm
+- /posts/new
+  - PostForm
